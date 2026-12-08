@@ -449,14 +449,15 @@
 <script>
   const ADMIN_WHATSAPP_NUMBER = "919845000000";
 
-  const RTDB_BASE = "https://hudkoreels-22c3d-default-rtdb.firebaseio.com/kundafresh_rtdb";
-  const ORDERS_KEY = "kundafresh_pro_orders_v1";
-  const ADS_KEY = "kundafresh_media_ads_v1";
-  const AD_INQ_KEY = "kundafresh_ad_inquiries_v1";
-  const JOIN_REQ_KEY = "kundafresh_join_requests_v1";
-  const JOIN_APPS_KEY = "kundafresh_join_apps_v1";
-  const ZONES_KEY = "kundafresh_master_zones_v1";
-  const CONFIG_KEY = "kundafresh_master_config_v1";
+  // ಹೊಸ Firebase RTDB URL ಸಿಕ್ಕಾಗ ಇಲ್ಲಿ ಮಾತ್ರ ಬದಲಾಯಿಸಿ (ಸದ್ಯಕ್ಕೆ deactivated URL ನಿಂದ error ಬರದಂತೆ safe fallback ಇದೆ)
+  const RTDB_BASE = "";
+  const ORDERS_KEY = "kundaone_orders_v1";
+  const ADS_KEY = "kundaone_media_ads_v1";
+  const AD_INQ_KEY = "kundaone_ad_inquiries_v1";
+  const JOIN_REQ_KEY = "kundaone_join_requests_v1";
+  const JOIN_APPS_KEY = "kundaone_join_apps_v1";
+  const ZONES_KEY = "kundaone_master_zones_v1";
+  const CONFIG_KEY = "kundaone_master_config_v1";
 
   const DEFAULT_ZONES = ["Bagvadi - Hemmadi - Noojadi - Haklady", "Kundapura - Koteshwara - Tekkatte"];
   const DEFAULT_MEDIA_ADS = [
@@ -589,6 +590,7 @@
   function prevStory() { storyIndex = (storyIndex - 1 + KUNDAPURA_STORIES.length) % KUNDAPURA_STORIES.length; renderStory(); }
 
   async function rtdbPut(path, val) {
+    if (!RTDB_BASE) return false;
     try {
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), 5000);
@@ -604,17 +606,24 @@
   }
 
   async function rtdbGet(path) {
+    if (!RTDB_BASE) return null;
     try {
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), 5000);
       const res = await fetch(`${RTDB_BASE}/${path}.json`, { signal: controller.signal });
       clearTimeout(timer);
       if (!res.ok) return null;
-      return await res.json();
+      const data = await res.json();
+      if (data && typeof data === "object" && data.error) return null;
+      return data;
     } catch (e) { return null; }
   }
 
   async function syncCloud() {
+    applyConfig();
+    renderAds();
+    if (!RTDB_BASE) return;
+
     const [orders, ads, config, zones, joinReqs, joinApps] = await Promise.all([
       rtdbGet("orders"), rtdbGet("ads"), rtdbGet("config"), rtdbGet("zones"),
       rtdbGet("join_requests"), rtdbGet("join_applications")
@@ -797,7 +806,7 @@
       : `ನಮಸ್ಕಾರ, ನಾನು KundaOne Join Us ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ್ದೇನೆ.\nID: ${reqId}\nRole: Delivery Boy\nಹೆಸರು: ${name}\nಫೋನ್: ${phone}\nZone: ${zone}\nಊರು: ${town}\nವಾಹನ: ${vehicle}\nDL / Vehicle No: ${licenseNo}\n(ಗುರುತು ಚೀಟಿ, Driving License ಮತ್ತು Rider Photo ಕಳುಹಿಸುತ್ತಿದ್ದೇನೆ)`;
 
     document.getElementById("waDocLink").href = `https://wa.me/${ADMIN_WHATSAPP_NUMBER}?text=${encodeURIComponent(waText)}`;
-    document.getElementById("afterJoinMsg").textContent = `ಅರ್ಜಿ #${reqId} KundaOne Admin ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ! ಈಗ WhatsApp ಮೂಲಕ ದಾಖಲೆಗಳನ್ನು ಕಳುಹಿಸಿ.`;
+    document.getElementById("afterJoinMsg").textContent = `ಅರ್ಜಿ #${reqId} ದಾಖಲಾಗಿದೆ! ಈಗ WhatsApp ಮೂಲಕ ದಾಖಲೆಗಳನ್ನು ಕಳುಹಿಸಿ.`;
     document.getElementById("afterJoinWaBox").style.display = "block";
     if (btn) btn.disabled = false;
     toast(`ಅರ್ಜಿ #${reqId} ಸಲ್ಲಿಕೆಯಾಗಿದೆ!`);
