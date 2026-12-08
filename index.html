@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KundaFresh — ಕುಂದಾಪುರದ ತಾಜಾ ಉತ್ಪನ್ನಗಳು & ಸ್ಥಳೀಯ ಸೇವೆಗಳು</title>
+  <title>KundaOne — Everything You Need. One App. (ಕುಂದಾಪುರ)</title>
   <style>
     :root {
       --primary: #0f766e;
@@ -27,7 +27,7 @@
 
     .topbar {
       position: sticky; top: 0; z-index: 150;
-      background: rgba(9, 13, 22, 0.94);
+      background: rgba(9, 13, 22, 0.95);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid rgba(255,255,255,0.08);
       color: #fff;
@@ -36,16 +36,18 @@
       max-width: 1120px; margin: 0 auto; padding: 10px 16px;
       display: flex; justify-content: space-between; align-items: center; gap: 8px;
     }
-    .brand-box { display: flex; align-items: center; gap: 9px; min-width: 0; }
-    .brand-icon {
-      width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0;
-      background: linear-gradient(135deg, var(--teal), var(--accent));
-      display: flex; align-items: center; justify-content: center; font-size: 1.1rem;
+    .brand-box { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-logo-box {
+      width: 38px; height: 38px; border-radius: 11px; flex-shrink: 0;
+      background: #ffffff;
+      display: flex; align-items: center; justify-content: center; padding: 3px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
     }
     .brand-text { min-width: 0; }
-    .brand-text h1 { font-size: 1.05rem; font-weight: 900; line-height: 1.15; }
+    .brand-text h1 { font-size: 1.08rem; font-weight: 900; line-height: 1.15; letter-spacing: 0.2px; }
+    .brand-text h1 span { color: var(--accent); }
     .brand-text small {
-      display: block; font-size: 0.68rem; color: #99f6e4;
+      display: block; font-size: 0.68rem; color: #fed7aa;
       white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     }
     .nav-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
@@ -61,7 +63,7 @@
     .hero {
       background:
         radial-gradient(circle at 82% 18%, rgba(20, 184, 166, 0.24), transparent 42%),
-        radial-gradient(circle at 16% 85%, rgba(249, 115, 22, 0.18), transparent 48%),
+        radial-gradient(circle at 16% 85%, rgba(249, 115, 22, 0.20), transparent 48%),
         linear-gradient(160deg, #042f2e 0%, #090d16 58%, #111827 100%);
       color: #fff; padding: 32px 16px 40px;
     }
@@ -191,10 +193,17 @@
 <header class="topbar">
   <div class="topbar-inner">
     <div class="brand-box">
-      <div class="brand-icon">🌿</div>
+      <div class="brand-logo-box">
+        <svg viewBox="0 0 100 110" width="32" height="32" xmlns="http://www.w3.org/2000/svg">
+          <path d="M36 22 V14 C36 7 64 7 64 14 V22" fill="none" stroke="#0b2545" stroke-width="6" stroke-linecap="round"/>
+          <rect x="25" y="22" width="50" height="76" rx="25" fill="#0b2545"/>
+          <rect x="37" y="34" width="12" height="52" rx="5" fill="#ffffff"/>
+          <path d="M20 58 Q40 68 78 28 L88 38 L58 63 L85 92 L67 92 L47 68 Q27 68 20 58 Z" fill="#f97316"/>
+        </svg>
+      </div>
       <div class="brand-text">
-        <h1>KundaFresh</h1>
-        <small id="headerTagline">ಕುಂದಾಪುರದ ತಾಜಾ ಉತ್ಪನ್ನಗಳು & ಸ್ಥಳೀಯ ಸೇವೆಗಳು</small>
+        <h1>Kunda<span>One</span></h1>
+        <small id="headerTagline">Everything You Need. One App. • ಕುಂದಾಪುರ</small>
       </div>
     </div>
     <div class="nav-actions">
@@ -211,11 +220,11 @@
     <div>
       <div class="hero-tag">
         <span class="pulse"></span>
-        <span>Kundapura • Fresh Goods • Home Services</span>
+        <span>KundaOne • Everything You Need. One App.</span>
       </div>
       <h2>ಮನೆಯ ಬಾಗಿಲಿಗೆ <span>ತಾಜಾ ಉತ್ಪನ್ನಗಳು & ಅಗತ್ಯ ಸೇವೆಗಳು</span></h2>
       <p class="sub">
-        ಮೀನು, ಚಿಕನ್, ದಿನಸಿ, ಹಣ್ಣುಗಳು, ಡೈರಿ ಉತ್ಪನ್ನಗಳಿಂದ ಹಿಡಿದು ಎಲೆಕ್ಟ್ರಿಕಲ್, ಪ್ಲಂಬಿಂಗ್, ತೆಂಗಿನ ಮರ ಹತ್ತುವ ಸೇವೆ, ಹುಲ್ಲು ಕತ್ತರಿಸುವುದು ಮತ್ತು ಔಷಧಿವರೆಗೆ — ನಿಮ್ಮ ದಿನನಿತ್ಯದ ಅಗತ್ಯಗಳನ್ನು ಒಂದೇ ವೇದಿಕೆಯಲ್ಲಿ ತಲುಪಿಸುವ ಬ್ರ್ಯಾಂಡೆಡ್ ವ್ಯವಸ್ಥೆ.
+        ಮೀನು, ಚಿಕನ್, ದಿನಸಿ, ಹಣ್ಣುಗಳು, ಡೈರಿ ಉತ್ಪನ್ನಗಳಿಂದ ಹಿಡಿದು ಎಲೆಕ್ಟ್ರಿಕಲ್, ಪ್ಲಂಬಿಂಗ್, ತೆಂಗಿನ ಮರ ಹತ್ತುವ ಸೇವೆ, ಹುಲ್ಲು ಕತ್ತರಿಸುವುದು ಮತ್ತು ಔಷಧಿವರೆಗೆ — ನಿಮ್ಮ ದಿನನಿತ್ಯದ ಅಗತ್ಯಗಳನ್ನು ಒಂದೇ ವೇದಿಕೆಯಲ್ಲಿ ತಲುಪಿಸುವ KundaOne ವ್ಯವಸ್ಥೆ.
       </p>
       <div class="hero-btns">
         <button type="button" class="btn btn-teal" onclick="openJoinModal()">🤝 Join Us (Owner / Rider)</button>
@@ -263,13 +272,13 @@
   <div class="sec-head">
     <span class="sec-pill">ಆರ್ಡರ್ ಸ್ಥಿತಿ</span>
     <h3>ನಿಮ್ಮ Order No ಮೂಲಕ ಲೈವ್ ಸ್ಟೇಟಸ್ ಪರಿಶೀಲಿಸಿ</h3>
-    <p>ಆರ್ಡರ್ ಮಾಡಿದಾಗ ದೊರೆತ Order No (ಉದಾ: KF1234) ನಮೂದಿಸಿ ತಕ್ಷಣ ಸ್ಥಿತಿ ತಿಳಿಯಿರಿ</p>
+    <p>ಆರ್ಡರ್ ಮಾಡಿದಾಗ ದೊರೆತ Order No (ಉದಾ: KO1234) ನಮೂದಿಸಿ ತಕ್ಷಣ ಸ್ಥಿತಿ ತಿಳಿಯಿರಿ</p>
   </div>
 
   <div class="track-card">
     <label for="orderNoInput" style="font-size:0.8rem; font-weight:800; color:var(--primary);">Order No ನಮೂದಿಸಿ</label>
     <div class="track-row">
-      <input type="text" id="orderNoInput" placeholder="ಉದಾ: KF1024">
+      <input type="text" id="orderNoInput" placeholder="ಉದಾ: KO1024 / KF1024">
       <button type="button" class="btn btn-dark" onclick="trackByOrderNo()">🔍 Status ನೋಡಿ</button>
     </div>
     <div class="track-result" id="orderTrackResult"></div>
@@ -279,7 +288,7 @@
 <section class="section" id="services" style="padding-top: 6px;">
   <div class="sec-head">
     <span class="sec-pill">ಸೇವೆಗಳು & ವಿಭಾಗಗಳು</span>
-    <h3>ನಮ್ಮ ವೇದಿಕೆಯಲ್ಲಿರುವ ವಿಭಾಗಗಳು ಮತ್ತು ಸೇವೆಗಳು</h3>
+    <h3>KundaOne ವೇದಿಕೆಯಲ್ಲಿರುವ ವಿಭಾಗಗಳು ಮತ್ತು ಸೇವೆಗಳು</h3>
     <p>ದೈನಂದಿನ ಆಹಾರ ಪದಾರ್ಥಗಳಿಂದ ಹಿಡಿದು ಮನೆ ಮತ್ತು ತೋಟದ ಅಗತ್ಯ ಸೇವೆಗಳವರೆಗೆ</p>
   </div>
 
@@ -320,7 +329,7 @@
 <section class="section" style="padding-top: 6px;">
   <div class="why-card">
     <span class="sec-pill">ನಮ್ಮ ಆಯ್ಕೆ ಯಾಕೆ?</span>
-    <h3 style="font-size:1.3rem; font-weight:900; color:var(--navy);">ನಮ್ಮ ಆ್ಯಪ್ ಅನ್ನೇ ಯಾಕೆ ಬಳಸಬೇಕು?</h3>
+    <h3 style="font-size:1.3rem; font-weight:900; color:var(--navy);">KundaOne ಆ್ಯಪ್ ಅನ್ನೇ ಯಾಕೆ ಬಳಸಬೇಕು?</h3>
     <p style="font-size:0.86rem; color:var(--muted); margin-top:3px;">ಒಮ್ಮೆ ಬಳಸಿದರೆ ಡಿಲೀಟ್ ಮಾಡದೆ ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲೇ ಉಳಿಸಿಕೊಂಡು ಪದೇ ಪದೇ ಆರ್ಡರ್ ಮಾಡುವಷ್ಟು ಉಪಯುಕ್ತ</p>
 
     <div class="why-grid">
@@ -347,7 +356,7 @@
 <footer>
   <div class="footer-inner">
     <div>
-      <strong style="color:#fff;">KundaFresh</strong> • ಕುಂದಾಪುರ & ಸುತ್ತಮುತ್ತಲಿನ ತಾಜಾ ಸೇವೆಗಳ ವೇದಿಕೆ
+      <strong style="color:#fff;">KundaOne</strong> • Everything You Need. One App. (ಕುಂದಾಪುರ & ಸುತ್ತಮುತ್ತ)
     </div>
     <div style="display:flex; gap:8px; flex-wrap:wrap;">
       <button type="button" class="btn btn-sm btn-teal" onclick="openJoinModal()">🤝 Join Us</button>
@@ -356,11 +365,10 @@
   </div>
 </footer>
 
-<!-- Join Us Modal: Zone Dropdown + Detailed Fields + WhatsApp Document Guidance -->
 <div class="modal" id="joinModal">
   <div class="modal-sheet">
     <div style="display:flex; justify-content:space-between; align-items:center;">
-      <h3 style="font-size:1.05rem; font-weight:900;">🤝 Join KundaFresh</h3>
+      <h3 style="font-size:1.05rem; font-weight:900;">🤝 Join KundaOne</h3>
       <button type="button" class="btn btn-sm btn-danger" onclick="closeModal('joinModal')">✕</button>
     </div>
 
@@ -403,23 +411,22 @@
 
     <div class="doc-hint-box" id="docRequirementHint">
       <b>📎 ವೆರಿಫಿಕೇಶನ್ ಡಾಕ್ಯುಮೆಂಟ್ ಸೂಚನೆ:</b>
-      ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ ತಕ್ಷಣ ನಿಮ್ಮ <strong>Aadhaar Card</strong> ಮತ್ತು <strong>ಅಂಗಡಿ ಫೋಟೋ / ಬ್ಯುಸಿನೆಸ್ ವಿವರ</strong>ವನ್ನು <strong>WhatsApp</strong> ಮೂಲಕ ಕಳುಹಿಸಿ.
+      ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ ತಕ್ಷಣ ನಿಮ್ಮ <strong>ID Card</strong> ಮತ್ತು <strong>ಅಂಗಡಿ ಫೋಟೋ / ಬ್ಯುಸಿನೆಸ್ ವಿವರ</strong>ವನ್ನು <strong>WhatsApp</strong> ಮೂಲಕ ಕಳುಹಿಸಿ.
     </div>
 
-    <button type="button" class="btn btn-success" style="width:100%; margin-top:14px;" onclick="submitJoinRegistration()">✅ Submit Application</button>
+    <button type="button" id="submitJoinBtn" class="btn btn-success" style="width:100%; margin-top:14px;" onclick="submitJoinRegistration()">✅ Submit Application</button>
 
     <div id="afterJoinWaBox" style="display:none; margin-top:12px; padding:12px; border-radius:12px; background:#f0fdf4; border:1px solid #86efac; text-align:center;">
       <div style="font-size:0.84rem; font-weight:800; color:#14532d; margin-bottom:8px;" id="afterJoinMsg"></div>
-      <a id="waDocLink" href="#" target="_blank" rel="noopener" class="btn btn-wa" style="width:100%;">📲 WhatsApp ನಲ್ಲಿ Documents ಕಳುಹಿಸಿ</a>
+      <a id="waDocLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa" style="width:100%;">📲 WhatsApp ನಲ್ಲಿ Documents ಕಳುಹಿಸಿ</a>
     </div>
   </div>
 </div>
 
-<!-- Advertise With Us Modal -->
 <div class="modal" id="adModal">
   <div class="modal-sheet">
     <div style="display:flex; justify-content:space-between; align-items:center;">
-      <h3 style="font-size:1.05rem; font-weight:900;">📢 Advertise With Us</h3>
+      <h3 style="font-size:1.05rem; font-weight:900;">📢 Advertise With KundaOne</h3>
       <button type="button" class="btn btn-sm btn-danger" onclick="closeModal('adModal')">✕</button>
     </div>
 
@@ -435,12 +442,11 @@
     <label>ಸಂಪರ್ಕ ಮೊಬೈಲ್ (10 ಅಂಕಿ) *</label>
     <input type="tel" id="adPhone" maxlength="10" placeholder="9876543210">
 
-    <button type="button" class="btn btn-orange" style="width:100%; margin-top:14px;" onclick="submitAdInquiry()">✅ Submit Ad Request</button>
+    <button type="button" id="submitAdBtn" class="btn btn-orange" style="width:100%; margin-top:14px;" onclick="submitAdInquiry()">✅ Submit Ad Request</button>
   </div>
 </div>
 
 <script>
-  // ಡಾಕ್ಯುಮೆಂಟ್ ಪಡೆಯಲು ನಿಮ್ಮ WhatsApp ನಂಬರ್ (91 + 10 ಅಂಕಿ) ಇಲ್ಲಿ ಹಾಕಿ
   const ADMIN_WHATSAPP_NUMBER = "919845000000";
 
   const RTDB_BASE = "https://hudkoreels-22c3d-default-rtdb.firebaseio.com/kundafresh_rtdb";
@@ -448,6 +454,7 @@
   const ADS_KEY = "kundafresh_media_ads_v1";
   const AD_INQ_KEY = "kundafresh_ad_inquiries_v1";
   const JOIN_REQ_KEY = "kundafresh_join_requests_v1";
+  const JOIN_APPS_KEY = "kundafresh_join_apps_v1";
   const ZONES_KEY = "kundafresh_master_zones_v1";
   const CONFIG_KEY = "kundafresh_master_config_v1";
 
@@ -467,19 +474,19 @@
     {
       badge: "02 / 04 • ತೀರ, ನದಿ & ಕಡಲ ತಾಜಾತನ",
       title: "ಸೌಪರ್ಣಿಕಾ, ವಾರಾಹಿ, ಪಂಚಗಂಗಾವಳಿ ಮತ್ತು ಅರಬ್ಬೀ ಕಡಲ ತೀರ",
-      body: "ಕಡಲ ಅಲೆಗಳು ಮತ್ತು ನದಿಗಳ ಸಂಗಮದ ನಡುವೆ ಬೆಳೆದ ಕುಂದಾಪುರ ಭಾಗದ ತಾಜಾ ಮೀನು, ಸಮುದ್ರದ ಸೊಬಗು ಮತ್ತು ಶಾಂತ ಸಂಜೆಗಳು ಇಲ್ಲಿನ ಜನರ ಬದುಕಿನ ಅವಿಭಾಜ್ಯ ಅಂಗ. ಬೆಳಗಿನ ತಾಜಾತನ ನೇರವಾಗಿ ನಿಮ್ಮ ಮನೆಗೆ ತಲುಪುವಂತಿರಬೇಕು ಎಂಬುದೇ ನಮ್ಮ ಆಶಯ.",
+      body: "ಕಡಲ ಅಲೆಗಳು ಮತ್ತು ನದಿಗಳ ಸಂಗಮದ ನಡುವೆ ಬೆಳೆದ ಕುಂದಾಪುರ ಭಾಗದ ತಾಜಾ ಮೀನು, ಸಮುದ್ರದ ಸೊಬಗು ಮತ್ತು ಶಾಂತ ಸಂಜೆಗಳು ಇಲ್ಲಿನ ಜನರ ಬದುಕಿನ ಅವಿಭಾಜ್ಯ ಅಂಗ. ಬೆಳಗಿನ ತಾಜಾತನ ನೇರವಾಗಿ ನಿಮ್ಮ ಮನೆಗೆ ತಲುಪುವಂತಿರಬೇಕು ಎಂಬುದೇ KundaOne ಆಶಯ.",
       places: ["🌊 ಕುಂದಾಪುರ ಕಡಲ ತೀರ", "🚣 ಪಂಚಗಂಗಾವಳಿ ನದಿ", "🌅 ಮರವಂತೆ & ಕೋಡಿ", "🐟 ತಾಜಾ ಕಡಲ ಮೀನು"]
     },
     {
       badge: "03 / 04 • ಸುತ್ತಮುತ್ತಲ ಊರುಗಳು & ಹಸಿರು",
       title: "ಬಗ್ವಾಡಿ, ಹೆಮ್ಮಾಡಿ, ಹಕ್ಲಾಡಿ, ನೂಜಾಡಿ — ಹಸಿರು ತೋಟಗಳ ಊರುಗಳು",
-      body: "ಹೈವೇ ಪಕ್ಕದ ಪೇಟೆಗಳಿಂದ ಹಿಡಿದು ಒಳನಾಡಿನ ತೆಂಗು, ಅಡಿಕೆ, ಭತ್ತದ ಗದ್ದೆಗಳ ನಡುವಿನ ಊರುಗಳವರೆಗೆ — ಬಗ್ವಾಡಿ, ಹೆಮ್ಮಾಡಿ, ಹಕ್ಲಾಡಿ, ನೂಜಾಡಿ, ತೆಕ್ಕಟ್ಟೆ ಮುಂತಾದ ಪ್ರದೇಶಗಳ ಜನರ ದೈನಂದಿನ ಅಗತ್ಯಗಳನ್ನು ವೇಗವಾಗಿ ಪೂರೈಸಲು KundaFresh ಸದಾ ಸಿದ್ಧ.",
+      body: "ಹೈವೇ ಪಕ್ಕದ ಪೇಟೆಗಳಿಂದ ಹಿಡಿದು ಒಳನಾಡಿನ ತೆಂಗು, ಅಡಿಕೆ, ಭತ್ತದ ಗದ್ದೆಗಳ ನಡುವಿನ ಊರುಗಳವರೆಗೆ — ಬಗ್ವಾಡಿ, ಹೆಮ್ಮಾಡಿ, ಹಕ್ಲಾಡಿ, ನೂಜಾಡಿ, ತೆಕ್ಕಟ್ಟೆ ಮುಂತಾದ ಪ್ರದೇಶಗಳ ಜನರ ದೈನಂದಿನ ಅಗತ್ಯಗಳನ್ನು ವೇಗವಾಗಿ ಪೂರೈಸಲು KundaOne ಸದಾ ಸಿದ್ಧ.",
       places: ["🌴 ಬಗ್ವಾಡಿ & ಹೆಮ್ಮಾಡಿ", "🌿 ಹಕ್ಲಾಡಿ & ನೂಜಾಡಿ", "🛣️ ಕೋಟೇಶ್ವರ & ತೆಕ್ಕಟ್ಟೆ", "🌾 ಹಸಿರು ಗ್ರಾಮೀಣ ಲಯ"]
     },
     {
       badge: "04 / 04 • ದೈನಂದಿನ ಬದುಕಿನ ವಿಶ್ವಾಸಾರ್ಹ ಸಂಗಾತಿ",
       title: "ಪ್ರತಿ ದಿನದ ಅಗತ್ಯಕ್ಕೆ ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿರುವ ನಂಬಿಕೆಯ ಆ್ಯಪ್",
-      body: "ಇಂದು ತಾಜಾ ಮೀನು ಅಥವಾ ಚಿಕನ್, ನಾಳೆ ದಿನಸಿ ಅಥವಾ ಹಣ್ಣು, ಮತ್ತೊಂದು ದಿನ ಎಲೆಕ್ಟ್ರಿಕಲ್, ಪ್ಲಂಬಿಂಗ್ ಅಥವಾ ತೆಂಗಿನ ಮರ ಹತ್ತುವ ಸೇವೆ — ನಿಮ್ಮ ಮನೆಯ ಪ್ರತಿ ಅಗತ್ಯಕ್ಕೂ ತಕ್ಷಣ ಸ್ಪಂದಿಸುವ ವೇದಿಕೆಯಾಗಿ ಇದನ್ನು ಸದಾ ಜೊತೆಗಿಟ್ಟುಕೊಳ್ಳಿ.",
+      body: "ಇಂದು ತಾಜಾ ಮೀನು ಅಥವಾ ಚಿಕನ್, ನಾಳೆ ದಿನಸಿ ಅಥವಾ ಹಣ್ಣು, ಮತ್ತೊಂದು ದಿನ ಎಲೆಕ್ಟ್ರಿಕಲ್, ಪ್ಲಂಬಿಂಗ್ ಅಥವಾ ತೆಂಗಿನ ಮರ ಹತ್ತುವ ಸೇವೆ — ನಿಮ್ಮ ಮನೆಯ ಪ್ರತಿ ಅಗತ್ಯಕ್ಕೂ ತಕ್ಷಣ ಸ್ಪಂದಿಸುವ ವೇದಿಕೆಯಾಗಿ KundaOne ಅನ್ನು ಸದಾ ಜೊತೆಗಿಟ್ಟುಕೊಳ್ಳಿ.",
       places: ["🐟 Fish & Chicken", "🛒 Grocery & Dairy", "🔧 Electric & Plumbing", "🌴 Tree & Grass Care"]
     }
   ];
@@ -489,12 +496,43 @@
   let adIndex = 0;
   let adTimer = null;
 
+  function toSafeArray(val) {
+    if (!val) return [];
+    if (Array.isArray(val)) return val.filter(Boolean);
+    if (typeof val === "object") {
+      return Object.entries(val).map(([k, v]) => (v && typeof v === "object" ? { id: v.id || k, ...v } : null)).filter(Boolean);
+    }
+    return [];
+  }
+
+  function mergeRecordsById(primaryArr, secondaryArr) {
+    const map = new Map();
+    if (Array.isArray(secondaryArr)) {
+      secondaryArr.forEach((item, idx) => {
+        if (item && typeof item === "object") {
+          const idVal = item.id || item.appId || item.requestId || item.key || `rec_${idx}`;
+          map.set(String(idVal), { ...item, id: idVal });
+        }
+      });
+    }
+    if (Array.isArray(primaryArr)) {
+      primaryArr.forEach((item, idx) => {
+        if (item && typeof item === "object") {
+          const idVal = item.id || item.appId || item.requestId || item.key || `rec_${idx}`;
+          const k = String(idVal);
+          map.set(k, { ...(map.get(k) || {}), ...item, id: idVal });
+        }
+      });
+    }
+    return Array.from(map.values()).sort((a, b) => (Number(b.ts || 0) - Number(a.ts || 0)));
+  }
+
   function toast(msg) {
     const el = document.getElementById("toast");
     el.textContent = msg;
     el.style.display = "block";
     clearTimeout(window._toastT);
-    window._toastT = setTimeout(() => { el.style.display = "none"; }, 2300);
+    window._toastT = setTimeout(() => { el.style.display = "none"; }, 2400);
   }
 
   function openModal(id) { document.getElementById(id).classList.add("open"); }
@@ -525,8 +563,8 @@
     document.getElementById("ownerExtraFields").style.display = role === "shop_owner" ? "block" : "none";
     document.getElementById("riderExtraFields").style.display = role === "delivery_boy" ? "block" : "none";
     document.getElementById("docRequirementHint").innerHTML = role === "shop_owner"
-      ? `<b>📎 ವೆರಿಫಿಕೇಶನ್ ಡಾಕ್ಯುಮೆಂಟ್ ಸೂಚನೆ:</b> ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ ತಕ್ಷಣ ನಿಮ್ಮ <strong>Aadhaar Card</strong> ಮತ್ತು <strong>ಅಂಗಡಿ ಫೋಟೋ / ಬ್ಯುಸಿನೆಸ್ ವಿವರ</strong>ವನ್ನು <strong>WhatsApp</strong> ಮೂಲಕ ಕಳುಹಿಸಿ.`
-      : `<b>📎 ವೆರಿಫಿಕೇಶನ್ ಡಾಕ್ಯುಮೆಂಟ್ ಸೂಚನೆ:</b> ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ ತಕ್ಷಣ ನಿಮ್ಮ <strong>Aadhaar Card</strong>, <strong>Driving License</strong> ಮತ್ತು <strong>Rider Photo</strong>ವನ್ನು <strong>WhatsApp</strong> ಮೂಲಕ ಕಳುಹಿಸಿ.`;
+      ? `<b>📎 ವೆರಿಫಿಕೇಶನ್ ಡಾಕ್ಯುಮೆಂಟ್ ಸೂಚನೆ:</b> ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ ತಕ್ಷಣ ನಿಮ್ಮ <strong>ಗುರುತು ಚೀಟಿ (ID)</strong> ಮತ್ತು <strong>ಅಂಗಡಿ ಫೋಟೋ / ಬ್ಯುಸಿನೆಸ್ ವಿವರ</strong>ವನ್ನು <strong>WhatsApp</strong> ಮೂಲಕ ಕಳುಹಿಸಿ.`
+      : `<b>📎 ವೆರಿಫಿಕೇಶನ್ ಡಾಕ್ಯುಮೆಂಟ್ ಸೂಚನೆ:</b> ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ ತಕ್ಷಣ ನಿಮ್ಮ <strong>ಗುರುತು ಚೀಟಿ (ID)</strong>, <strong>Driving License</strong> ಮತ್ತು <strong>Rider Photo</strong>ವನ್ನು <strong>WhatsApp</strong> ಮೂಲಕ ಕಳುಹಿಸಿ.`;
   }
 
   function renderStory() {
@@ -552,31 +590,50 @@
 
   async function rtdbPut(path, val) {
     try {
-      await fetch(`${RTDB_BASE}/${path}.json`, {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 5000);
+      const res = await fetch(`${RTDB_BASE}/${path}.json`, {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(val)
+        body: JSON.stringify(val),
+        signal: controller.signal
       });
-    } catch (e) {}
+      clearTimeout(timer);
+      return res.ok;
+    } catch (e) { return false; }
   }
 
   async function rtdbGet(path) {
     try {
-      const res = await fetch(`${RTDB_BASE}/${path}.json`);
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 5000);
+      const res = await fetch(`${RTDB_BASE}/${path}.json`, { signal: controller.signal });
+      clearTimeout(timer);
       if (!res.ok) return null;
       return await res.json();
     } catch (e) { return null; }
   }
 
   async function syncCloud() {
-    const [orders, ads, config, zones, joinReqs] = await Promise.all([
-      rtdbGet("orders"), rtdbGet("ads"), rtdbGet("config"), rtdbGet("zones"), rtdbGet("join_requests")
+    const [orders, ads, config, zones, joinReqs, joinApps] = await Promise.all([
+      rtdbGet("orders"), rtdbGet("ads"), rtdbGet("config"), rtdbGet("zones"),
+      rtdbGet("join_requests"), rtdbGet("join_applications")
     ]);
-    if (Array.isArray(orders)) localStorage.setItem(ORDERS_KEY, JSON.stringify(orders));
-    if (Array.isArray(ads) && ads.length) localStorage.setItem(ADS_KEY, JSON.stringify(ads));
+    if (orders !== null) localStorage.setItem(ORDERS_KEY, JSON.stringify(toSafeArray(orders)));
+    if (ads !== null) {
+      const adArr = toSafeArray(ads);
+      if (adArr.length) localStorage.setItem(ADS_KEY, JSON.stringify(adArr));
+    }
     if (config && typeof config === "object") localStorage.setItem(CONFIG_KEY, JSON.stringify(config));
-    if (Array.isArray(zones) && zones.length) localStorage.setItem(ZONES_KEY, JSON.stringify(zones));
-    if (Array.isArray(joinReqs)) localStorage.setItem(JOIN_REQ_KEY, JSON.stringify(joinReqs));
+    if (zones !== null) {
+      const zArr = toSafeArray(zones);
+      if (zArr.length) localStorage.setItem(ZONES_KEY, JSON.stringify(zArr));
+    }
+    const mergedJoin = mergeRecordsById(toSafeArray(joinApps), toSafeArray(joinReqs));
+    if (mergedJoin.length) {
+      localStorage.setItem(JOIN_REQ_KEY, JSON.stringify(mergedJoin));
+      localStorage.setItem(JOIN_APPS_KEY, JSON.stringify(mergedJoin));
+    }
 
     applyConfig();
     renderAds();
@@ -664,6 +721,7 @@
   }
 
   async function submitJoinRegistration() {
+    const btn = document.getElementById("submitJoinBtn");
     const role = document.getElementById("joinRoleSelect").value;
     const zone = document.getElementById("joinZoneSelect").value;
     const town = (document.getElementById("joinTown").value || "").trim();
@@ -688,13 +746,15 @@
       return;
     }
 
-    const reqId = "JOIN-" + Math.floor(1000 + Math.random() * 9000);
+    if (btn) btn.disabled = true;
+
+    const nowTs = Date.now();
+    const reqId = "KO-JOIN-" + Math.floor(1000 + Math.random() * 9000);
     const roleLabel = role === "shop_owner" ? "Shop Owner" : "Delivery Boy";
 
-    let list = [];
-    try { list = JSON.parse(localStorage.getItem(JOIN_REQ_KEY) || "[]"); } catch (e) {}
-    list.unshift({
+    const newApp = {
       id: reqId,
+      ts: nowTs,
       role,
       roleLabel,
       zone,
@@ -706,24 +766,45 @@
       shopAddr: role === "shop_owner" ? shopAddr : "",
       vehicle: role === "delivery_boy" ? vehicle : "",
       licenseNo: role === "delivery_boy" ? licenseNo : "",
-      docInstruction: role === "shop_owner" ? "Send Aadhaar & Shop Photo via WhatsApp" : "Send Aadhaar, DL & Rider Photo via WhatsApp",
+      docInstruction: role === "shop_owner" ? "Send ID & Shop Photo via WhatsApp" : "Send ID, DL & Rider Photo via WhatsApp",
       status: "Pending Verification",
       createdAt: new Date().toLocaleString()
-    });
-    localStorage.setItem(JOIN_REQ_KEY, JSON.stringify(list));
-    await rtdbPut("join_requests", list);
+    };
+
+    const [cloudReq, cloudApps] = await Promise.all([
+      rtdbGet("join_requests"),
+      rtdbGet("join_applications")
+    ]);
+    let localReq = [];
+    try { localReq = JSON.parse(localStorage.getItem(JOIN_REQ_KEY) || "[]"); } catch (e) {}
+
+    const combined = mergeRecordsById(
+      [newApp],
+      mergeRecordsById(localReq, mergeRecordsById(toSafeArray(cloudApps), toSafeArray(cloudReq)))
+    );
+
+    localStorage.setItem(JOIN_REQ_KEY, JSON.stringify(combined));
+    localStorage.setItem(JOIN_APPS_KEY, JSON.stringify(combined));
+
+    await Promise.all([
+      rtdbPut("join_requests", combined),
+      rtdbPut("join_applications", combined),
+      rtdbPut(`join_requests_by_id/${reqId}`, newApp)
+    ]);
 
     const waText = role === "shop_owner"
-      ? `ನಮಸ್ಕಾರ, ನಾನು KundaFresh Join Us ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ್ದೇನೆ.\nID: ${reqId}\nRole: Shop Owner\nಹೆಸರು: ${name}\nಫೋನ್: ${phone}\nZone: ${zone}\nಊರು: ${town}\nಅಂಗಡಿ: ${shopName} (${serviceType})\nವಿಳಾಸ: ${shopAddr}\n(Aadhaar Card ಮತ್ತು ಅಂಗಡಿ ಫೋಟೋ ಕಳುಹಿಸುತ್ತಿದ್ದೇನೆ)`
-      : `ನಮಸ್ಕಾರ, ನಾನು KundaFresh Join Us ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ್ದೇನೆ.\nID: ${reqId}\nRole: Delivery Boy\nಹೆಸರು: ${name}\nಫೋನ್: ${phone}\nZone: ${zone}\nಊರು: ${town}\nವಾಹನ: ${vehicle}\nDL / Vehicle No: ${licenseNo}\n(Aadhaar Card, Driving License ಮತ್ತು Rider Photo ಕಳುಹಿಸುತ್ತಿದ್ದೇನೆ)`;
+      ? `ನಮಸ್ಕಾರ, ನಾನು KundaOne Join Us ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ್ದೇನೆ.\nID: ${reqId}\nRole: Shop Owner\nಹೆಸರು: ${name}\nಫೋನ್: ${phone}\nZone: ${zone}\nಊರು: ${town}\nಅಂಗಡಿ: ${shopName} (${serviceType})\nವಿಳಾಸ: ${shopAddr}\n(ಗುರುತು ಚೀಟಿ ಮತ್ತು ಅಂಗಡಿ ಫೋಟೋ ಕಳುಹಿಸುತ್ತಿದ್ದೇನೆ)`
+      : `ನಮಸ್ಕಾರ, ನಾನು KundaOne Join Us ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ್ದೇನೆ.\nID: ${reqId}\nRole: Delivery Boy\nಹೆಸರು: ${name}\nಫೋನ್: ${phone}\nZone: ${zone}\nಊರು: ${town}\nವಾಹನ: ${vehicle}\nDL / Vehicle No: ${licenseNo}\n(ಗುರುತು ಚೀಟಿ, Driving License ಮತ್ತು Rider Photo ಕಳುಹಿಸುತ್ತಿದ್ದೇನೆ)`;
 
     document.getElementById("waDocLink").href = `https://wa.me/${ADMIN_WHATSAPP_NUMBER}?text=${encodeURIComponent(waText)}`;
-    document.getElementById("afterJoinMsg").textContent = `ಅರ್ಜಿ #${reqId} Admin Panel ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ! ಈಗ WhatsApp ಮೂಲಕ ದಾಖಲೆಗಳನ್ನು ಕಳುಹಿಸಿ.`;
+    document.getElementById("afterJoinMsg").textContent = `ಅರ್ಜಿ #${reqId} KundaOne Admin ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ! ಈಗ WhatsApp ಮೂಲಕ ದಾಖಲೆಗಳನ್ನು ಕಳುಹಿಸಿ.`;
     document.getElementById("afterJoinWaBox").style.display = "block";
+    if (btn) btn.disabled = false;
     toast(`ಅರ್ಜಿ #${reqId} ಸಲ್ಲಿಕೆಯಾಗಿದೆ!`);
   }
 
   async function submitAdInquiry() {
+    const btn = document.getElementById("submitAdBtn");
     const refUser = (document.getElementById("adRef").value || "").trim();
     const biz = (document.getElementById("adBiz").value || "").trim();
     const offer = (document.getElementById("adOffer").value || "").trim();
@@ -734,23 +815,32 @@
       return;
     }
 
-    let list = [];
-    try { list = JSON.parse(localStorage.getItem(AD_INQ_KEY) || "[]"); } catch (e) {}
-    list.unshift({
-      id: "ADINQ-" + Math.floor(1000 + Math.random() * 9000),
+    if (btn) btn.disabled = true;
+    const nowTs = Date.now();
+    const newInq = {
+      id: "KO-AD-" + Math.floor(1000 + Math.random() * 9000),
+      ts: nowTs,
       refUser, biz, offer, phone,
+      commissionEarned: 200,
       commissionStatus: "Pending Approval",
       createdAt: new Date().toLocaleString()
-    });
-    localStorage.setItem(AD_INQ_KEY, JSON.stringify(list));
-    await rtdbPut("ad_inquiries", list);
+    };
+
+    const cloudInq = toSafeArray(await rtdbGet("ad_inquiries"));
+    let localInq = [];
+    try { localInq = JSON.parse(localStorage.getItem(AD_INQ_KEY) || "[]"); } catch (e) {}
+    const merged = mergeRecordsById([newInq], mergeRecordsById(localInq, cloudInq));
+
+    localStorage.setItem(AD_INQ_KEY, JSON.stringify(merged));
+    await rtdbPut("ad_inquiries", merged);
 
     document.getElementById("adRef").value = "";
     document.getElementById("adBiz").value = "";
     document.getElementById("adOffer").value = "";
     document.getElementById("adPhone").value = "";
+    if (btn) btn.disabled = false;
     closeModal("adModal");
-    toast("Ad ರಿಕ್ವೆಸ್ಟ್ ಸಲ್ಲಿಕೆಯಾಗಿದೆ!");
+    toast("KundaOne Ad ರಿಕ್ವೆಸ್ಟ್ ಸಲ್ಲಿಕೆಯಾಗಿದೆ!");
   }
 
   function esc(s) {
